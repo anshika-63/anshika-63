@@ -1,5 +1,7 @@
 <img src="banner.svg" width="100%" alt="Anshika Verma: mechanical engineering student and Python developer" />
  
+<img src="conveyor.svg" width="100%" alt="Tech stack: Python, C, HTML, CSS, Git, GitHub, VS Code. Learning: JavaScript, React, Node.js, Express, MongoDB" />
+ 
 ### ⚙️ Spec sheet
  
 ```python
@@ -12,23 +14,14 @@ anshika = Machine(
 )
 ```
  
-### 🔩 Bill of materials
- 
-| Part | Components | Condition |
-|:--|:--|:--|
-| Main drive | <img src="https://skillicons.dev/icons?i=python,c" height="36" alt="Python, C" /> | 🟢 In service |
-| Outer body | <img src="https://skillicons.dev/icons?i=html,css" height="36" alt="HTML, CSS" /> | 🟢 In service |
-| Toolbox | <img src="https://skillicons.dev/icons?i=git,github,vscode" height="36" alt="Git, GitHub, VS Code" /> | 🟢 In service |
-| Next upgrade | <img src="https://skillicons.dev/icons?i=javascript,react,nodejs,express,mongodb" height="36" alt="JavaScript, React, Node.js, Express, MongoDB" /> | 🟡 Under testing |
- 
 ### 🏗️ Prototype bay
  
-| Build | What it does | Stage |
-|:--|:--|:--|
-| [**Presenza**](https://github.com/anshika-63/Presenza) | AI classroom presence check and automated attendance | 🟡 Idea & development |
-| [**Acoustic Event Classifier**](https://github.com/anshika-63/Public-Space-Acoustic-Classification) | Recognises public-space sounds (scikit-learn, librosa, Streamlit) | 🔵 Project |
-| [**AI Duplicate Detection**](https://github.com/anshika-63/AI-Duplicate-Detection) | Finds duplicate documents and near-duplicate images (team of two) | 🔵 Academic project |
-| [**UptoSkills AI Assistant**](https://github.com/anshika-63/uptoskills-ai-assistant) | Document ingestion pipeline for an AI assistant | 🤝 Collaboration |
+<p align="center">
+  <a href="https://github.com/anshika-63/Presenza"><img src="card-presenza.svg" width="410" alt="Presenza: AI classroom attendance" /></a>
+  <a href="https://github.com/anshika-63/Public-Space-Acoustic-Classification"><img src="card-acoustic.svg" width="410" alt="Acoustic event classifier" /></a>
+  <a href="https://github.com/anshika-63/AI-Duplicate-Detection"><img src="card-duplicate.svg" width="410" alt="AI duplicate detection" /></a>
+  <a href="https://github.com/anshika-63/uptoskills-ai-assistant"><img src="card-uptoskills.svg" width="410" alt="UptoSkills AI assistant" /></a>
+</p>
  
 ### 🧪 Stress tests
  
@@ -53,4 +46,5 @@ anshika = Machine(
 </p>
  
 <p align="center"><i>A developer in progress, one commit at a time.</i></p>
+ 
  
